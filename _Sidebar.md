@@ -1,4 +1,4 @@
-<h1><a href="#">Nodak Nodak</a></h1>
+<h1><a href="/">Nodak Nodak</a></h1>
 
 <h2>😎Nodak Nodak Specialists</h2>
 
