@@ -14,6 +14,7 @@
   <li><a href="https://www.figma.com/file/h1qrAKRuFblBeIcbjZ0Q2B?embed_host=notion&kind=file&mode=design&node-id=9%3A183&t=yHv17XgBcck3MAvl-1&type=design&viewer=1"> 화면 구성</a></li>
   <li><a href="기술스택-선정이유"> 기술 스택 선정 이유</a></li>
   <li><a href="폴더-구조"> 폴더 구조</a></li>
+ <li><a href="유저스토리"> 유저스토리</a></li>
 </ul>
 
 <h2>📅 주간 팀 활동</h2>
