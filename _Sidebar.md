@@ -1,12 +1,12 @@
 <h1><a href="/prgrms-fe-devcourse/FEDC5_NodakNodak_Noah/wiki/">Nodak Nodak</a></h1>
 
-<h2>😎Nodak Nodak Specialists</h2>
+<h2>😎 Nodak Nodak Specialists</h2>
 
 <ul>
   <li><a href="노아팀-소개">팀 소개</a></li>
   <li><a href="팀-컨벤션">팀 컨벤션</a></li>
 </ul>
-<h2>프로젝트</h2>
+<h2>✏️ 프로젝트</h2>
 
 <ul>
   <li><a href="팀-컨벤션#code-naming"> 스타일 가이드</a></li>
