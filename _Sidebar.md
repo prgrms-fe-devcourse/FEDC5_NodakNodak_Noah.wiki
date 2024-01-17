@@ -3,8 +3,8 @@
 <h2>😎Nodak Nodak Specialists</h2>
 
 <ul>
-  <li><a href="https://github.com/prgrms-fe-devcourse/FEDC5_NodakNodak_Noah/wiki/%EB%85%B8%EC%95%84%ED%8C%80-%EC%86%8C%EA%B0%9C">팀 소개</a></li>
-  <li><a href="https://github.com/prgrms-fe-devcourse/FEDC5_NodakNodak_Noah/wiki/%ED%8C%80-%EC%BB%A8%EB%B2%A4%EC%85%98">팀 컨벤션</a></li>
+  <li><a href="노아팀-소개">팀 소개</a></li>
+  <li><a href="팀-컨벤션">팀 컨벤션</a></li>
 </ul>
 <h2>프로젝트</h2>
 
