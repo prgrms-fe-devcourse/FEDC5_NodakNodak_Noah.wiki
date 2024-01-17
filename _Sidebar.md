@@ -19,36 +19,36 @@
 <h2>📅 주간 팀 활동</h2>
 
 <ul>
-  <li><a href="#">0주차</a></li>
-  <li><a href="#">1주차</a></li>
-  <li><a href="#">2주차</a></li>
-  <li><a href="#">3주차</a></li>
-  <li><a href="#">4주차</a></li>
+  <li><a href="0주차-팀활동">0주차</a></li>
+  <li><a href="1주차-팀활동">1주차</a></li>
+  <li><a href="2주차-팀활동">2주차</a></li>
+  <li><a href="3주차-팀활동">3주차</a></li>
+  <li><a href="4주차-팀활동">4주차</a></li>
 
 </ul>
 
 <h2>🚀 데일리 스크럼</h2>
 
 <ul>
-  <li><a href="#">1주차</a></li>
-  <li><a href="#">2주차</a></li>
-  <li><a href="#">3주차</a></li>
-  <li><a href="#">4주차</a></li>
+  <li><a href="1주차-데일리-스크럼">1주차</a></li>
+  <li><a href="2주차-데일리-스크럼">2주차</a></li>
+  <li><a href="3주차-데일리-스크럼">3주차</a></li>
+  <li><a href="4주차-데일리-스크럼">4주차</a></li>
 </ul>
 
 <h2>👨‍🏫 멘토링</h2>
 
 <ul>
-  <li><a href="#">1주차</a></li>
-  <li><a href="#">2주차</a></li>
-  <li><a href="#">3주차</a></li>
-  <li><a href="#">4주차</a></li>
-  <li><a href="#">5주차</a></li>
+  <li><a href="1주차-멘토링">1주차</a></li>
+  <li><a href="2주차-멘토링">2주차</a></li>
+  <li><a href="3주차-멘토링">3주차</a></li>
+  <li><a href="4주차-멘토링">4주차</a></li>
+  <li><a href="5주차-멘토링">5주차</a></li>
 </ul>
 
 <h2>📚 회고</h2>
 
 <ul>
-  <li><a href="#">중간회고</a></li>
+  <li><a href="중간-회고">중간회고</a></li>
   <li><a href="#">2최종회고</a></li>
 </ul>
